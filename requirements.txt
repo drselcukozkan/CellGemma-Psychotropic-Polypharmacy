@@ -1,0 +1,16 @@
+# Dependencies observed in the research notebook.
+# Versions were not independently recovered or tested.
+numpy
+pandas
+scipy
+torch
+transformers
+accelerate
+safetensors
+huggingface_hub
+gseapy
+h5py
+requests
+duckdb
+beautifulsoup4
+pypdf
