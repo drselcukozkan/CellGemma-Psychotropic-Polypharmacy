@@ -34,22 +34,23 @@ The study focuses on three principal dimensions:
 - CellGemma: https://huggingface.co/google/cellgemma-e4b
 - MSigDB: https://www.gsea-msigdb.org/gsea/msigdb/
 
-## Planned Repository Structure
+## Repository Contents
 
-- `notebooks/` — Computational research notebooks.
-- `data/` — Processed experimental data.
-- `results/` — Model predictions and analytical outputs.
-- `figures/` — Publication figures.
-- `supplementary/` — Supplementary tables and methods.
-- `requirements.txt` — Software dependencies.
+- `CellGemma_Research_Notebook.ipynb` — Computational research workflow.
+- `CellGemma_Final_Results.zip` — Final analytical outputs.
+- `CellGemma_Publication_Figures.zip` — Six main publication figures.
+- `CellGemma_Supplementary_Materials.zip` — Fourteen supplementary tables, two supplementary figures, and supplementary methods.
+- `requirements.txt` — Python software dependencies.
 
 ## Scientific Limitations
 
-This study is entirely computational. Predicted drug combination responses have not been experimentally validated and should not be interpreted as evidence of clinical efficacy, safety, or pharmacological synergy.
+This study is entirely computational. Predicted drug combination responses have not been experimentally validated and should not be interpreted as evidence of clinical efficacy, safety, or pharmacological synergy. Potential overlap between the experimental benchmark data and the model's training data cannot be excluded.
 
 ## Reproducibility
 
-Research notebooks, processed data, and analytical outputs will be deposited following final verification and review of third-party licensing requirements.
+The repository provides the research notebook, analytical outputs, publication figures, and supplementary materials.
+
+The notebook documents the original computational workflow but has not been independently rerun from start to finish. Exact software versions remain to be verified.
 
 ## Manuscript Status
 
@@ -57,8 +58,8 @@ Preprint in preparation.
 
 ## Artificial Intelligence Disclosure
 
-ChatGPT assisted with computational workflow development, code generation, data analysis, visualization, literature synthesis, and manuscript preparation. The author retains responsibility for the scientific content and interpretation.
+ChatGPT assisted with computational workflow development, code generation, data analysis, visualization, literature synthesis, and manuscript preparation. The author retains responsibility for the scientific content, interpretation, and integrity of the research.
 
 ## License
 
-Licensing information will be provided following review of the applicable third-party data and model licenses.
+Licensing information is pending final review. Third-party datasets and model resources remain subject to their respective licenses and terms of use.
